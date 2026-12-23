@@ -18,7 +18,7 @@ TSUCHI to ITO is a fictional shop created for this design study. It is not a rea
 |---|---|
 | **Brand** | TSUCHI to ITO (土と糸) |
 | **Persona** | mingei (Folk craft) |
-| **Live Site (planned)** | `design.vintage-sundries-mingei.riumu.net` |
+| **Live Site** | [design.vintage-sundries-mingei.riumu.net](https://design.vintage-sundries-mingei.riumu.net/) |
 
 ## Design Concept
 
@@ -64,7 +64,7 @@ This repository is one of four design studies under the **vintage-sundries perso
 | zakka | hibi-zakka | Natural wa-modern, handcraft |
 | kottou | IKKOKU | Edo antiques, museum-grade |
 
-Navigator: [vintage-sundries](../README.md)
+Navigator: [design showroom](https://design-showroom.riumu.net/)
 
 ---
 
@@ -84,7 +84,7 @@ Navigator: [vintage-sundries](../README.md)
 |---|---|
 | **ブランド** | 土と糸（TSUCHI to ITO） |
 | **ペルソナ** | mingei（民藝） |
-| **公開URL（予定）** | `design.vintage-sundries-mingei.riumu.net` |
+| **公開URL** | [design.vintage-sundries-mingei.riumu.net](https://design.vintage-sundries-mingei.riumu.net/) |
 
 ## デザインコンセプト
 
@@ -107,4 +107,4 @@ Navigator: [vintage-sundries](../README.md)
 ## シリーズ
 
 ヴィンテージ雑貨 ・ ペルソナシリーズ4作のうち1作。
-ナビゲーターページ: [vintage-sundries](../README.md)
+ナビゲーターページ: [デザインショールーム](https://design-showroom.riumu.net/)
