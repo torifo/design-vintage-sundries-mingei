@@ -22,16 +22,18 @@ TSUCHI to ITO is a fictional shop created for this design study. It is not a rea
 
 ## Design Concept
 
-- **Color**: Indigo `#1d3a5f` × iron-rust brown `#7a4a2d` × unbleached linen `#f3ecdc` × vermilion seal `#a8412c`
-- **Typography**: Shippori Mincho B1 (display) × Noto Serif JP (body) × Sawarabi Mincho (kana)
+- **Color**: Indigo `#1d3a5f` × iron-rust brown `#7a4a2d` × unbleached linen `#f3ecdc` × vermilion seal `#a8412c` (`#dc6c56` on the deep-indigo block). Grey is split: `#928a7c` for rules only, `#61594c` for text
+- **Typography**: Shippori Mincho B1 (display) × Noto Serif JP (body). Body 15–16px, nothing under 12px
 - **Aesthetic**: Yanagi Soetsu's mingei movement × washi paper texture × vertical-rl typesetting
-- **UX**: Vertical-rl pull-quotes, seal-stamped store note, 4 articles ("yomimono"), and 4 "shop principles" in dark-inverted block
+- **UX**: Vertical-rl tagline (one horizontal line below 880px), store note signed with the shop seal, 4 articles ("yomimono"), and 4 "shop principles" in dark-inverted block
+- **Menu**: Below 600px, a "メニュー" button (14px, 46px high, 2px corners) lowers a four-panel noren built on `popover`; from 600px the same list sits in the header
+- **Signature motion**: Indigo bleeds out from one point (the icon on the menu button, bottom center on nav links) and draws back into it (`.nijimi`) — header menu only
 - **Texture**: SVG washi noise with `mix-blend-mode: multiply`
 
 ## Tech Stack
 
 - Pure HTML + CSS Custom Properties + Vanilla JS
-- Google Fonts CDN (Shippori Mincho B1 + Noto Serif JP + Sawarabi Mincho)
+- Google Fonts CDN (Shippori Mincho B1 + Noto Serif JP)
 - No framework, no build step — GitHub Pages ready
 
 ## Spec
@@ -88,16 +90,18 @@ Navigator: [design showroom](https://design-showroom.riumu.net/)
 
 ## デザインコンセプト
 
-- **カラー**: 紺藍 × 鉄錆 × 生成り × 朱印（アクセント）
-- **フォント**: Shippori Mincho B1（見出し）× Noto Serif JP（本文）× Sawarabi Mincho（かな）
+- **カラー**: 紺藍 × 鉄錆 × 生成り × 朱印（アクセント。深藍の上は明るい朱）。灰は飾りの線用と文字用に分ける
+- **フォント**: Shippori Mincho B1（見出し）× Noto Serif JP（本文）。本文 15〜16px、いちばん小さい字も 12px
 - **世界観**: 柳宗悦的民藝運動 × 和紙テクスチャ × 縦書き混在
-- **UX**: 縦書き引用、店主一筆（朱印付き）、読みもの4本、店の信条4条（ダーク反転）
+- **UX**: 縦書きのキャッチ（880px 未満は横一行）、店主一筆（署名の横に朱印）、読みもの4本、店の信条4条（ダーク反転）
+- **メニュー**: 600px 未満は「メニュー」（14px・高さ 46px・角丸 2px）で四枚の暖簾が下りる（`popover`）。600px からは同じリストを帯に並べる
+- **その店らしい動き**: 一点（メニューは印、ナビは下の中央）から藍がにじみ、離すと同じ点へ戻る（`.nijimi`）。帯のメニューだけに付ける
 - **テクスチャ**: SVG 和紙ノイズ＋暖色 multiply
 
 ## 技術
 
 - 純粋なHTML + CSS Custom Properties + Vanilla JS
-- Google Fonts CDN（Shippori Mincho B1 + Noto Serif JP + Sawarabi Mincho）
+- Google Fonts CDN（Shippori Mincho B1 + Noto Serif JP）
 - ビルド不要で GitHub Pages 対応
 
 ## 仕様書

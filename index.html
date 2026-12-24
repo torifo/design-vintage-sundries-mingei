@@ -5,24 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>土と糸 — TSUCHI to ITO｜民藝の古道具と仕事</title>
   <meta name="description" content="柳宗悦の説いた「用の美」を、いまの暮らしに。土物の器、藍染、木工。古民家に佇む民藝の古道具店。" />
+  <meta name="theme-color" content="#ece2cf" />
+  <link rel="canonical" href="https://design.vintage-sundries-mingei.riumu.net/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect width='32' height='32' rx='4' fill='%231d3a5f'/%3E%3Cpath d='M11 7h10M12 7c0 3-5 4-5 10 0 4 2 7 4 8h10c2-1 4-4 4-8 0-6-5-7-5-10' stroke='%23f3ecdc' stroke-width='2.2'/%3E%3Cpath d='M8 17c3-3 5 3 8 0s5 3 8 0' stroke='%23dc6c56' stroke-width='2.2'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="土と糸 — TSUCHI to ITO｜民藝の古道具と仕事" />
+  <meta property="og:description" content="柳宗悦の説いた「用の美」を、いまの暮らしに。土物の器、藍染、木工。古民家に佇む民藝の古道具店。" />
+  <meta property="og:url" content="https://design.vintage-sundries-mingei.riumu.net/" />
+  <meta property="og:image" content="https://design.vintage-sundries-mingei.riumu.net/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="生成りの地に、明朝体で「用の美を、いまの日々に。」と置いた、土と糸のページの頭" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;700;800&family=Noto+Serif+JP:wght@300;400;500;700&family=Sawarabi+Mincho&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;700;800&family=Noto+Serif+JP:wght@400&display=swap" rel="stylesheet">
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    :where(html,body){
-      line-break:strict;
-      word-break:normal;
-      overflow-wrap:break-word;
-      hanging-punctuation:allow-end;
-    }
-    :where(h1,h2,h3,h4,p,li,dt,dd,figcaption,blockquote,a,span,small,strong,em,button){
-      line-break:strict;
-      word-break:auto-phrase;
-      overflow-wrap:break-word;
-    }
-    :where(h1,h2,h3,h4,[class*=title],[class*=brand],[class*=label],[class*=tag],[class*=kanban],[class*=seal]){text-wrap:balance}
-    :where(p,li,dd,figcaption,blockquote){text-wrap:pretty}
     :root{
       --ai:#1d3a5f;            /* 紺藍 */
       --ai-fukai:#0f2238;       /* 深藍 */
@@ -31,21 +30,39 @@
       --kinari:#f3ecdc;         /* 生成り */
       --washi:#ece2cf;          /* 和紙 */
       --sumi:#1a1714;           /* 墨 */
+      --sumi-hon:#3b3732;       /* 墨（本文） */
       --kusa:#5a6b3e;           /* 草 */
       --shu:#a8412c;            /* 朱 */
-      --hai:#928a7c;            /* 灰 */
+      --shu-akari:#dc6c56;      /* 朱（深藍の上） */
+      --hai:#928a7c;            /* 灰（飾りの線だけ） */
+      --hai-moji:#61594c;       /* 灰（文字） */
       --font-mei:'Shippori Mincho B1','Noto Serif JP',serif;
       --font-honbun:'Noto Serif JP',serif;
-      --font-kana:'Sawarabi Mincho','Noto Serif JP',serif;
+      --obi:4.75rem;            /* 頭の帯の高さ */
+      --yoko:clamp(1.2rem,4vw,3rem); /* 左右の余白 */
+      --setsu:3.5rem;           /* 節の間 */
+      --mida:1.75rem;           /* 見出しと中身の間 */
+      --kaku:2px;               /* 角丸 */
     }
-    html{scroll-behavior:smooth;overflow-x:hidden}
+    @media(min-width:600px){:root{--obi:6rem}}
+    @media(min-width:880px){:root{--setsu:5.5rem;--mida:2.5rem}}
+    html{
+      scroll-behavior:smooth;
+      line-break:strict;
+      word-break:normal;
+      overflow-wrap:break-word;
+      hanging-punctuation:allow-end;
+    }
+    :where(h1,h2,h3){text-wrap:balance}
+    :where(p){word-break:keep-all;text-wrap:pretty}  /* 語の途中で折らない。切ってよい所に <wbr> を置く */
+    .ph{display:inline-block}          /* 見出しの、途中で折らないまとまり */
+    .ma{margin-inline-end:.4em}        /* わざと空ける間 */
     body{
       background:var(--kinari);
       color:var(--sumi);
       font-family:var(--font-honbun);
       font-weight:400;
       line-height:1.85;
-      overflow-x:hidden;
       letter-spacing:.04em;
       background-image:
         radial-gradient(ellipse at 20% 10%, rgba(122,74,45,.06), transparent 45%),
@@ -63,80 +80,220 @@
     }
     main,header,footer,section{position:relative;z-index:2}
     a{color:inherit;text-decoration:none}
-    img{display:block;max-width:100%}
+    :focus-visible{outline:2px solid var(--ai);outline-offset:3px}
+
+    .skip{
+      position:absolute;z-index:3;left:var(--yoko);top:.9rem;
+      display:inline-flex;align-items:center;min-height:46px;padding:0 1.2rem;
+      border-radius:var(--kaku);
+      background:var(--ai);color:var(--kinari);
+      font-family:var(--font-mei);font-weight:700;
+      translate:0 -200%;transition:translate .2s cubic-bezier(.16,1,.3,1);
+    }
+    .skip:focus-visible{translate:0 0}
+
+    /* 糸が一本引かれる下線（店名・フッターのリンク） */
+    .ito{
+      background:linear-gradient(currentColor,currentColor) 0 calc(100% - .6rem)/0 1px no-repeat;
+      transition:background-size .3s cubic-bezier(.16,1,.3,1),color .2s,scale .1s;
+    }
+    .ito:is(:hover,:focus-visible){background-size:100% 1px}
+    .ito:active{scale:.97}
 
     /* ─── ヘッダー ─── */
     header{
       display:flex;
-      align-items:flex-end;
+      align-items:center;
       justify-content:space-between;
-      padding:1.8rem clamp(1.2rem,4vw,3rem) 1.2rem;
+      height:var(--obi);
+      padding:0 var(--yoko);
       border-bottom:1px solid rgba(26,23,20,.12);
     }
     .brand{
+      display:inline-flex;
+      flex-direction:column;
+      justify-content:center;
+      min-height:46px;
       font-family:var(--font-mei);
       font-weight:700;
       font-size:clamp(1.2rem,2vw,1.55rem);
       letter-spacing:.18em;
       line-height:1.1;
+      white-space:nowrap;
     }
+    .brand.ito{background-position:0 100%}
     .brand small{
-      display:block;
-      font-size:.55em;
-      letter-spacing:.3em;
+      font-size:max(.55em,.75rem);
+      letter-spacing:.2em;
       color:var(--sabi);
       margin-top:.4em;
       font-weight:400;
     }
-    nav ul{list-style:none;display:flex;gap:clamp(1rem,2.5vw,2rem);font-family:var(--font-mei);font-size:.85rem;letter-spacing:.25em}
-    nav a{position:relative;padding-bottom:.3em;color:var(--sumi)}
-    nav a::after{
-      content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
-      background:var(--sumi);transform:scaleX(0);transform-origin:right;transition:transform .5s ease;
+
+    /* 藍がにじむ地：部品の一点（メニューは印、ナビは下の中央）から藍が広がり、離すと同じ点へ戻る（手本：UI Moments「Ink Switch」） */
+    .nijimi{position:relative;isolation:isolate;overflow:clip}
+    .nijimi::before{
+      content:"";position:absolute;z-index:-1;
+      left:var(--moto-x,50%);top:var(--moto-y,100%);
+      width:2rem;height:2rem;margin:-1rem;
+      border-radius:50%;
+      background:radial-gradient(closest-side,var(--ai) 70%,var(--ai-fukai) 82%,rgb(29 58 95/.32) 88%,transparent);
+      scale:0;
+      transition:scale .26s cubic-bezier(.5,0,.3,1);
     }
-    nav a:hover::after{transform:scaleX(1);transform-origin:left}
+
+    .menu-btn{
+      --moto-x:1.35rem;--moto-y:50%;
+      display:inline-flex;
+      align-items:center;
+      gap:.55rem;
+      height:46px;
+      padding:0 .8rem 0 .7rem;
+      border:1px solid rgba(26,23,20,.42);
+      border-radius:var(--kaku);
+      background:none;
+      color:var(--sumi);
+      font:700 .875rem/1 var(--font-mei);
+      letter-spacing:.1em;
+      cursor:pointer;
+      -webkit-tap-highlight-color:transparent;
+      transition:color .2s .04s,border-color .2s,scale .1s;
+    }
+    .menu-btn:active{scale:.97}
+    .menu-btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+    .menu-btn path{transform-box:fill-box;transform-origin:center;transition:transform .28s cubic-bezier(.2,.75,.25,1)}
+    .site-nav:has(:popover-open) .menu-btn{color:var(--kinari);border-color:var(--ai)}
+    .site-nav:has(:popover-open) .menu-btn::before{scale:10;transition:scale .35s cubic-bezier(.2,.75,.25,1)}
+    .site-nav:has(:popover-open) .menu-btn path:first-child{transform:translateY(3px) rotate(45deg)}
+    .site-nav:has(:popover-open) .menu-btn path:last-child{transform:translateY(-3px) rotate(-45deg)}
+
+    #site-menu{
+      width:auto;height:auto;
+      border:0;
+      background:none;
+      color:inherit;
+      overflow:visible;
+      list-style:none;
+      font-family:var(--font-mei);
+    }
+    /* 狭い画面：竿から四枚の暖簾が下りる */
+    @media(max-width:599.98px){
+      #site-menu{
+        position:absolute;inset:var(--obi) var(--yoko) auto;
+        grid-template-columns:repeat(4,1fr);
+        padding-top:1.4rem;
+        opacity:0;
+        transition-property:opacity,display,overlay;
+        transition-duration:.12s,.3s,.3s;
+        transition-delay:.16s,0s,0s;
+        transition-behavior:allow-discrete;
+      }
+      #site-menu:popover-open{display:grid;opacity:1;transition-delay:0s}
+      #site-menu::before{             /* 竿 */
+        content:"";position:absolute;left:-.55rem;right:-.55rem;top:.6rem;height:.45rem;
+        border-radius:1rem;
+        background:linear-gradient(var(--sabi-asa),var(--sabi) 60%,#4a2a18);
+      }
+      #site-menu::after{              /* 乳（竿に通す輪） */
+        content:"";position:absolute;inset:.45rem 0 auto;height:1rem;
+        background:linear-gradient(90deg,transparent 34%,var(--ai) 34% 66%,transparent 66%) 0 0/12.5% 100%;
+      }
+      #site-menu li{clip-path:inset(0 -1.5rem -2.5rem)}
+      #site-menu a{
+        display:flex;align-items:center;justify-content:center;
+        width:100%;height:12.25rem;    /* 縦書きの箱は幅が中身に縮むので、列の幅いっぱいに広げる */
+        padding-inline-start:.35em;
+        writing-mode:vertical-rl;
+        font-size:1.25rem;font-weight:700;letter-spacing:.35em;
+        -webkit-text-fill-color:var(--kinari); /* color は変えない（幅が切り替わったとき、帯のナビの色が揺れないように） */
+        background:
+          linear-gradient(0deg,rgb(15 34 56/.6) .3rem,transparent .3rem),
+          linear-gradient(90deg,rgb(255 255 255/.07),transparent 32%,rgb(0 0 0/.16) 62%,transparent 88%),
+          var(--ai);
+        box-shadow:0 -1rem 0 var(--ai),0 14px 22px -10px rgb(15 34 56/.5);
+        transform-origin:top;
+        translate:0 -105%;
+        transition:translate .2s cubic-bezier(.5,0,.3,1),transform .15s;
+        outline-color:var(--kinari);outline-offset:-7px;
+        -webkit-tap-highlight-color:transparent;
+      }
+      #site-menu li+li a::after{      /* 切れ目 */
+        content:"";position:absolute;left:0;top:2.6rem;bottom:0;width:2px;background:var(--kinari);
+      }
+      #site-menu:popover-open a{translate:0 0;transition:translate .28s cubic-bezier(.3,1.25,.5,1),transform .15s}
+      #site-menu li:nth-child(2) a{transition-delay:.02s,0s}
+      #site-menu li:nth-child(3) a{transition-delay:.04s,0s}
+      #site-menu li:nth-child(4) a{transition-delay:.06s,0s}
+      @media(hover:hover){#site-menu a:hover{transform:perspective(24rem) rotateX(-6deg)}}
+      #site-menu a:active{transform:perspective(24rem) rotateX(-14deg)} /* 手で押す */
+      @starting-style{
+        #site-menu:popover-open{opacity:0}
+        #site-menu:popover-open a{translate:0 -105%}
+      }
+    }
+    /* 広い画面：同じ四つを帯に並べる */
+    @media(min-width:600px){
+      .brand small{letter-spacing:.3em}
+      .menu-btn{display:none}
+      #site-menu{
+        position:static;display:flex;
+        margin-right:-.85em;
+        font-size:.9375rem;
+        letter-spacing:.25em;
+      }
+      #site-menu a{
+        display:flex;align-items:center;
+        min-height:46px;
+        padding:0 .85em 0 1.1em;
+        border-radius:var(--kaku);
+        transition:color .2s,scale .1s;
+      }
+      #site-menu a:active{scale:.97}
+      #site-menu a:is(:focus-visible,:active){color:var(--kinari)}
+      #site-menu a:is(:focus-visible,:active)::before{scale:7;transition:scale .35s cubic-bezier(.2,.75,.25,1)}
+      @media(hover:hover){
+        #site-menu a:hover{color:var(--kinari)}
+        #site-menu a:hover::before{scale:7;transition:scale .35s cubic-bezier(.2,.75,.25,1)}
+      }
+    }
 
     /* ─── ヒーロー ─── */
     .hero{
       display:grid;
-      grid-template-columns:1fr;
-      gap:clamp(2rem,5vw,4rem);
-      padding:clamp(3rem,8vw,7rem) clamp(1.2rem,4vw,3rem) clamp(4rem,9vw,6rem);
-      position:relative;
+      grid-template-columns:minmax(0,1fr);
+      gap:clamp(1.75rem,5vw,4rem);
+      padding:var(--setsu) var(--yoko);
     }
-    @media(min-width:880px){
-      .hero{grid-template-columns:minmax(260px,.42fr) 1fr;align-items:end}
-    }
+    /* 「手が憶える道具を」は 1 本の文。狭い画面は横一行、広い画面は縦一行で掛ける */
     .hero-tate{
-      writing-mode:vertical-rl;
+      display:flex;
+      align-items:center;
+      gap:.6em;
       font-family:var(--font-mei);
       font-weight:500;
-      font-size:clamp(1.6rem,3vw,2.2rem);
-      line-height:2.1;
+      font-size:clamp(1.1rem,6vw,1.6rem);
+      line-height:1.4;
       letter-spacing:.5em;
       color:var(--ai-fukai);
-      margin-left:auto;
-      max-height:clamp(280px,40vw,460px);
-      position:relative;
+      white-space:nowrap;
     }
-    .hero-tate span{display:block}
+    .hero-tate::before{
+      content:"";
+      flex:none;
+      width:.55em;height:.55em;
+      margin-inline:.12em;             /* 45 度に回した角を、左（縦のときは上）の線にそろえる */
+      background:var(--shu);
+      border-radius:2px;
+      rotate:45deg;
+    }
     .hero-tate .mark{
       color:var(--shu);
       font-weight:700;
     }
-    .hero-tate::before{
-      content:"";
-      position:absolute;
-      top:-.5em;right:-1.2em;
-      width:.6em;height:.6em;
-      background:var(--shu);
-      border-radius:2px;
-      transform:rotate(45deg);
-    }
     .hero-body h1{
       font-family:var(--font-mei);
       font-weight:800;
-      font-size:clamp(2.4rem,7vw,5.2rem);
+      font-size:clamp(2rem,10.6vw,2.4rem);
       line-height:1.15;
       letter-spacing:.04em;
       margin-bottom:clamp(1.5rem,3vw,2.5rem);
@@ -149,43 +306,55 @@
     }
     .hero-body h1 .small-en{
       display:block;
-      font-family:var(--font-mei);
-      font-size:.22em;
+      font-size:max(.22em,.75rem);
+      line-height:1.7;
       letter-spacing:.45em;
       color:var(--sabi);
       font-weight:500;
       margin-top:1.5em;
     }
     .hero-body p{
-      font-size:clamp(.95rem,1.4vw,1.05rem);
+      font-size:clamp(1rem,1.4vw,1.05rem);
       max-width:46em;
-      color:var(--sumi);
-      opacity:.85;
+      color:var(--sumi-hon);
     }
     .hero-meta{
-      display:flex;
-      flex-wrap:wrap;
-      gap:1rem 2rem;
+      display:grid;
+      gap:.5rem;
       margin-top:clamp(2rem,4vw,3rem);
       padding-top:1.5rem;
       border-top:1px solid rgba(26,23,20,.18);
       font-family:var(--font-mei);
-      font-size:.78rem;
-      letter-spacing:.22em;
-      color:var(--hai);
+      font-size:.8125rem;
     }
-    .hero-meta b{color:var(--ai-fukai);font-weight:500;letter-spacing:.15em;margin-left:.6em}
+    .hero-meta div{display:flex;gap:.9em}
+    .hero-meta dt{color:var(--hai-moji);letter-spacing:.22em}
+    .hero-meta dd{color:var(--ai-fukai);font-weight:500;letter-spacing:.15em}
+    @media(min-width:600px){
+      .hero-body h1{font-size:clamp(2.4rem,7vw,5.2rem)}
+      .hero-meta{display:flex;flex-wrap:wrap;gap:1rem 2rem}
+    }
+    @media(min-width:880px){
+      .hero{grid-template-columns:minmax(260px,.42fr) minmax(0,1fr)}
+      .hero-tate{
+        writing-mode:vertical-rl;
+        justify-self:end;align-self:start;
+        font-size:clamp(1.6rem,3vw,2.2rem);
+        line-height:2.1;
+      }
+    }
 
     /* ─── 章見出し共通 ─── */
     .shou{
       display:flex;
-      align-items:baseline;
-      gap:1.5rem;
-      padding:clamp(3rem,6vw,5rem) clamp(1.2rem,4vw,3rem) clamp(1.5rem,3vw,2.5rem);
+      flex-direction:column;
+      align-items:flex-start;
+      gap:.6rem;
+      padding:var(--setsu) var(--yoko) var(--mida);
       border-top:1px solid rgba(26,23,20,.14);
     }
-    @media(max-width:600px){
-      .shou{flex-direction:column;align-items:flex-start;gap:.6rem}
+    @media(min-width:600px){
+      .shou{flex-direction:row;align-items:baseline;gap:1.5rem}
     }
     .shou .no{
       font-family:var(--font-mei);
@@ -207,7 +376,7 @@
     }
     .shou h2 small{
       display:block;
-      font-size:.4em;
+      font-size:max(.4em,.75rem);
       letter-spacing:.35em;
       color:var(--sabi);
       font-weight:500;
@@ -216,7 +385,7 @@
 
     /* ─── 引用ブロック（柳宗悦） ─── */
     .quote{
-      padding:clamp(3rem,6vw,5rem) clamp(1.2rem,4vw,3rem);
+      padding:var(--setsu) var(--yoko);
       background:
         linear-gradient(rgba(29,58,95,.04),rgba(29,58,95,.04)),
         radial-gradient(circle at 30% 40%, rgba(122,74,45,.08), transparent 60%);
@@ -225,37 +394,36 @@
       text-align:center;
     }
     .quote blockquote{
+      width:fit-content;
       font-family:var(--font-mei);
       font-weight:400;
-      font-size:clamp(1.15rem,2.2vw,1.7rem);
+      font-size:clamp(1.1rem,2.2vw,1.7rem);
       line-height:2.4;
-      letter-spacing:.2em;
+      letter-spacing:.12em;
       color:var(--ai-fukai);
-      max-width:32em;
       margin:0 auto;
+      padding:0 1.2em;
       position:relative;
     }
+    @media(min-width:600px){.quote blockquote{letter-spacing:.18em}}
+    /* かぎ括弧は文の左上と右下に掛ける */
     .quote blockquote::before,
-    .quote blockquote::after{
-      font-family:var(--font-mei);
-      color:var(--shu);
-      opacity:.6;
-    }
-    .quote blockquote::before{content:"「";position:absolute;left:-.6em;top:-.3em}
-    .quote blockquote::after{content:"」";margin-left:.1em}
+    .quote blockquote::after{position:absolute;color:var(--shu);opacity:.7;letter-spacing:0}
+    .quote blockquote::before{content:"「";left:0;top:-.6em}
+    .quote blockquote::after{content:"」";right:0;bottom:-.6em}
     .quote cite{
       display:block;
       font-style:normal;
-      margin-top:2rem;
+      margin-top:2.25rem;
       font-family:var(--font-mei);
-      font-size:.85rem;
-      letter-spacing:.4em;
+      font-size:.875rem;
+      letter-spacing:.3em;
       color:var(--sabi);
     }
-    .quote cite::before{content:"——  ";color:var(--hai)}
+    .quote cite::before{content:"——";margin-inline-end:.6em;color:var(--hai)}
 
     /* ─── 道具棚（商品） ─── */
-    .tana{padding:0 clamp(1.2rem,4vw,3rem) clamp(4rem,7vw,6rem)}
+    .tana{padding:0 var(--yoko) var(--setsu)}
     .tana-grid{
       display:grid;
       grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));
@@ -285,7 +453,7 @@
     .dougu-cap{
       padding:1.2rem 0 0;
       display:grid;
-      grid-template-columns:1fr auto;
+      grid-template-columns:minmax(0,1fr) auto;
       gap:.4rem 1rem;
     }
     .dougu-cap h3{
@@ -297,35 +465,37 @@
     }
     .dougu-cap h3 small{
       display:block;
-      font-size:.6em;
-      letter-spacing:.3em;
+      font-size:.75rem;
+      letter-spacing:.25em;
       color:var(--sabi);
       font-weight:400;
-      margin-top:.5em;
+      margin-top:.45em;
     }
     .dougu-cap .price{
       font-family:var(--font-mei);
       font-weight:500;
-      font-size:.95rem;
+      font-size:1rem;
       letter-spacing:.1em;
       color:var(--ai-fukai);
       align-self:end;
+      line-height:1.4;
       white-space:nowrap;
     }
-    .dougu-cap .price small{font-size:.75em;color:var(--hai);margin-right:.2em}
+    .dougu-cap .price small{font-size:.8em;color:var(--hai-moji);margin-right:.2em}
     .dougu-cap p{
       grid-column:1/-1;
-      font-size:.85rem;
-      color:var(--hai);
+      font-size:.95rem;
+      color:var(--hai-moji);
       line-height:1.8;
       letter-spacing:.05em;
+      text-wrap:balance;
     }
     .dougu .tag{
       position:absolute;top:.8rem;left:.8rem;
       font-family:var(--font-mei);
-      font-size:.7rem;
+      font-size:.75rem;
       letter-spacing:.3em;
-      padding:.3em .9em;
+      padding:.3em .6em .3em .9em;
       background:var(--shu);
       color:var(--kinari);
       z-index:3;
@@ -335,13 +505,10 @@
 
     /* ─── 作り手 ─── */
     .tsukurite{
-      padding:0 clamp(1.2rem,4vw,3rem) clamp(4rem,7vw,6rem);
+      padding:0 var(--yoko) var(--setsu);
       display:grid;
-      grid-template-columns:1fr;
-      gap:clamp(2rem,4vw,3rem);
-    }
-    @media(min-width:780px){
-      .tsukurite{grid-template-columns:repeat(3,1fr)}
+      grid-template-columns:minmax(0,1fr);
+      gap:clamp(1.5rem,4vw,3rem);
     }
     .hito{
       padding:clamp(1.5rem,2.5vw,2rem);
@@ -349,17 +516,17 @@
       border:1px solid rgba(26,23,20,.16);
       position:relative;
     }
-    .hito::before{
+    .hito::before{                     /* 角に当てた藍の布。札の文字に掛からない大きさ */
       content:"";
       position:absolute;
       top:-1px;left:-1px;
-      width:2.2rem;height:2.2rem;
+      width:1.2rem;height:1.2rem;
       background:var(--ai-fukai);
     }
     .hito-no{
       font-family:var(--font-mei);
-      font-size:.78rem;
-      letter-spacing:.4em;
+      font-size:.8125rem;
+      letter-spacing:.3em;
       color:var(--sabi);
       margin-bottom:.8rem;
     }
@@ -370,42 +537,40 @@
       letter-spacing:.12em;
       margin-bottom:.3rem;
     }
+    .hito p{
+      font-size:.95rem;
+      line-height:1.95;
+      color:var(--sumi-hon);
+    }
     .hito .yomi{
       font-family:var(--font-mei);
-      font-size:.78rem;
+      font-size:.8125rem;
       letter-spacing:.3em;
-      color:var(--hai);
-      margin-bottom:1.5rem;
+      color:var(--hai-moji);
+      margin-bottom:1.25rem;
     }
     .hito .kobou{
       font-family:var(--font-mei);
-      font-size:.8rem;
-      letter-spacing:.25em;
+      font-size:.8125rem;
+      letter-spacing:.2em;
       color:var(--ai-fukai);
       margin-bottom:1rem;
       display:inline-block;
-      padding:.3em .8em;
+      padding:.3em .6em .3em .8em;
       border:1px solid var(--ai-fukai);
-    }
-    .hito p{
-      font-size:.85rem;
-      line-height:1.95;
-      color:var(--sumi);
-      opacity:.85;
     }
 
     /* ─── 読みもの ─── */
     .yomimono{
-      padding:0 clamp(1.2rem,4vw,3rem) clamp(4rem,7vw,6rem);
+      padding:0 var(--yoko) var(--setsu);
       display:grid;
-      grid-template-columns:1fr;
+      grid-template-columns:minmax(0,1fr);
       gap:clamp(2rem,4vw,3rem);
     }
-    @media(min-width:780px){.yomimono{grid-template-columns:repeat(2,1fr)}}
     .article{
       display:grid;
-      grid-template-columns:auto 1fr;
-      gap:1.5rem;
+      grid-template-columns:auto minmax(0,1fr);
+      gap:clamp(1.1rem,2vw,1.5rem);
       align-items:start;
       padding-bottom:2rem;
       border-bottom:1px solid rgba(26,23,20,.14);
@@ -415,9 +580,10 @@
       writing-mode:vertical-rl;
       font-weight:700;
       font-size:1.3rem;
-      letter-spacing:.4em;
+      line-height:1.7;
+      letter-spacing:.35em;
       color:var(--shu);
-      padding:.3em .4em;
+      padding:.5em .3em .15em;
       border:1px solid var(--shu);
       align-self:start;
     }
@@ -429,67 +595,64 @@
       line-height:1.6;
       margin-bottom:.6rem;
     }
+    .article p{font-size:.95rem;line-height:1.9;color:var(--sumi-hon)}
     .article .date{
       font-family:var(--font-mei);
-      font-size:.75rem;
-      letter-spacing:.3em;
-      color:var(--hai);
-      margin-bottom:.8rem;
+      font-size:.8125rem;
+      letter-spacing:.25em;
+      color:var(--hai-moji);
+      margin-bottom:.6rem;
     }
-    .article p{font-size:.85rem;line-height:1.9;color:var(--sumi);opacity:.85}
 
     /* ─── 信条 ─── */
     .shinjou{
-      padding:clamp(3rem,6vw,5rem) clamp(1.2rem,4vw,3rem) clamp(4rem,7vw,6rem);
+      padding:var(--setsu) var(--yoko);
       background:var(--ai-fukai);
       color:var(--kinari);
-      position:relative;
-      overflow:hidden;
+      overflow:clip;
     }
     .shinjou::before{
       content:"";position:absolute;inset:0;
       background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><filter id='n'><feTurbulence baseFrequency='.9' numOctaves='2'/><feColorMatrix values='0 0 0 0 0.9  0 0 0 0 0.85  0 0 0 0 0.7  0 0 0 0.06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
       pointer-events:none;
     }
-    .shinjou .shou{padding:0 0 2rem;border:none;color:var(--kinari)}
-    .shinjou .shou .no{color:var(--shu)}
-    .shinjou .shou h2{color:var(--kinari)}
-    .shinjou .shou h2 small{color:var(--washi);opacity:.7}
+    .shinjou .shou{padding:0 0 var(--mida);border:none}
+    .shinjou .shou .no{color:var(--shu-akari)}
+    .shinjou .shou .no::after{background:var(--shu-akari)}
+    .shinjou .shou h2 small{color:var(--washi);opacity:.75}
     .shinjou-list{
       display:grid;
       grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));
       gap:2rem;
-      max-width:1100px;
       position:relative;
     }
     .jou{position:relative;padding-left:2.5rem}
     .jou .num{
-      position:absolute;left:0;top:-.2em;
+      position:absolute;left:0;top:.1em;
       font-family:var(--font-mei);
       font-weight:800;
       font-size:1.6rem;
-      color:var(--shu);
+      color:var(--shu-akari);
       line-height:1;
     }
-    .jou h4{
+    .jou h3{
       font-family:var(--font-mei);
       font-weight:700;
-      font-size:1.05rem;
+      font-size:1.15rem;
+      line-height:1.7;
       letter-spacing:.12em;
-      margin-bottom:.8rem;
-      color:var(--kinari);
+      margin-bottom:.6rem;
     }
-    .jou p{font-size:.85rem;line-height:1.95;color:var(--washi);opacity:.85}
+    .jou p{font-size:.95rem;line-height:1.95;color:var(--washi);opacity:.9}
 
     /* ─── 訪う ─── */
     .otonau{
-      padding:clamp(4rem,7vw,6rem) clamp(1.2rem,4vw,3rem);
+      padding:var(--setsu) var(--yoko);
       display:grid;
-      grid-template-columns:1fr;
-      gap:clamp(2rem,4vw,3rem);
+      grid-template-columns:minmax(0,1fr);
+      gap:clamp(2.75rem,4vw,3rem);
       align-items:start;
     }
-    @media(min-width:780px){.otonau{grid-template-columns:1fr 1fr}}
     .mise-info{
       font-family:var(--font-mei);
     }
@@ -498,24 +661,25 @@
       font-size:clamp(2rem,4vw,2.8rem);
       letter-spacing:.18em;
       line-height:1.3;
-      margin-bottom:.4em;
     }
-    .mise-info h2 small{display:block;font-size:.35em;letter-spacing:.5em;color:var(--sabi);margin-top:.8em;font-weight:500}
+    .mise-info h2 small{display:block;font-size:max(.35em,.75rem);letter-spacing:.5em;color:var(--sabi);margin-top:.8em;font-weight:500}
+    .mise-info p{margin-top:1.5rem;font-size:1rem;line-height:2;letter-spacing:.06em}
     .mise-info dl{
       display:grid;
-      grid-template-columns:auto 1fr;
-      gap:1rem 1.5rem;
+      grid-template-columns:auto minmax(0,1fr);
+      gap:1rem 1.25rem;
       margin-top:2rem;
-      font-size:.9rem;
-      letter-spacing:.1em;
+      font-size:.95rem;
+      letter-spacing:.08em;
     }
     .mise-info dt{
       color:var(--sabi);
       letter-spacing:.3em;
       white-space:nowrap;
       border-right:1px solid var(--sabi);
-      padding-right:1.2rem;
-      font-size:.8rem;
+      padding-right:1rem;
+      font-size:.875rem;
+      line-height:2;
     }
     .mise-info dd{line-height:1.8}
     .mise-card{
@@ -524,64 +688,80 @@
       padding:clamp(1.8rem,3vw,2.8rem);
       position:relative;
     }
-    .mise-card::before{
+    .mise-card::before{                /* 枠の線にまたがる札 */
       content:"民藝";
       position:absolute;
-      top:-.7em;left:1.5em;
-      background:var(--kinari);
+      top:0;left:1.1em;
+      translate:0 -50%;
+      line-height:1.4;
+      background:linear-gradient(transparent calc(50% - 2px),var(--kinari) 0 50%,var(--washi) 0);
       font-family:var(--font-mei);
       font-weight:700;
-      font-size:.9rem;
+      font-size:.95rem;
       letter-spacing:.4em;
-      padding:0 .8em;
+      padding:0 .3em 0 .7em;
       color:var(--shu);
     }
-    .mise-card .stamp{
-      position:absolute;
-      top:1.5rem;right:1.5rem;
+    .mise-card p{
+      font-family:var(--font-mei);
+      font-size:1rem;
+      line-height:2;
+      letter-spacing:.06em;
+    }
+    .mise-card p + p{margin-top:1rem}
+    /* 署名の横に店主印を捺す */
+    .mise-card .shomei{
+      display:flex;align-items:center;justify-content:flex-end;gap:1.1rem;
+      margin-top:1.75rem;
+      font-size:.875rem;
+      letter-spacing:.3em;
+      color:var(--sabi);
+    }
+    .stamp{
+      flex:none;
       width:4rem;height:4rem;
       border:2px solid var(--shu);
       border-radius:50%;
       display:flex;align-items:center;justify-content:center;
-      font-family:var(--font-mei);
       font-weight:800;
       font-size:.95rem;
       color:var(--shu);
       letter-spacing:.05em;
-      transform:rotate(-8deg);
+      rotate:-8deg;
       writing-mode:vertical-rl;
       line-height:1.2;
     }
-    .mise-card p{
-      font-family:var(--font-mei);
-      font-size:.9rem;
-      line-height:2;
-      letter-spacing:.08em;
-    }
-    .mise-card p + p{margin-top:1rem}
 
     /* ─── フッター ─── */
     footer{
-      padding:clamp(3rem,5vw,4rem) clamp(1.2rem,4vw,3rem) 2rem;
+      padding:3.5rem var(--yoko) 2rem;
       border-top:1px solid rgba(26,23,20,.14);
       display:grid;
-      grid-template-columns:1fr;
-      gap:2rem;
+      grid-template-columns:minmax(0,1fr);
+      gap:1.25rem 2rem;
     }
-    @media(min-width:780px){footer{grid-template-columns:1fr auto;align-items:end}}
     footer .brand{font-size:1.1rem}
     footer .links{
-      display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem;
-      font-family:var(--font-mei);font-size:.78rem;letter-spacing:.3em;color:var(--hai);
+      list-style:none;
+      display:flex;flex-wrap:wrap;gap:0 2rem;
+      font-family:var(--font-mei);font-size:.875rem;letter-spacing:.2em;color:var(--hai-moji);
     }
+    footer .links a{display:flex;align-items:center;min-height:46px}
+    footer .links a:is(:hover,:focus-visible){color:var(--ai-fukai)}
     footer .copyr{
       grid-column:1/-1;
       font-family:var(--font-mei);
-      font-size:.7rem;
-      letter-spacing:.4em;
-      color:var(--hai);
-      padding-top:1.5rem;
+      font-size:.75rem;
+      letter-spacing:.2em;
+      color:var(--hai-moji);
+      padding-top:1.25rem;
       border-top:1px dashed rgba(26,23,20,.18);
+    }
+
+    @media(min-width:880px){
+      .tsukurite{grid-template-columns:repeat(3,minmax(0,1fr))}
+      .yomimono,.otonau{grid-template-columns:repeat(2,minmax(0,1fr))}
+      footer{grid-template-columns:minmax(0,1fr) auto;align-items:end}
     }
 
     /* アニメーション */
@@ -590,99 +770,86 @@
     .delay-1{animation-delay:.15s}
     .delay-2{animation-delay:.3s}
     .delay-3{animation-delay:.45s}
-    .delay-4{animation-delay:.6s}
 
     @media(prefers-reduced-motion:reduce){
-      *,*::before,*::after{animation-duration:0!important;transition:none!important}
+      html{scroll-behavior:auto}
+      .reveal{animation:none}
+      *,*::before,*::after{transition-duration:0s!important;transition-delay:0s!important}
     }
   </style>
 </head>
 <body>
+<a class="skip" href="#main">本文へ</a>
 
 <header>
-  <a class="brand" href="../" aria-label="土と糸 ホーム">
-    土と糸
-    <small>TSUCHI to ITO</small>
-  </a>
-  <nav>
-    <ul>
-      <li><a href="#tana">道具</a></li>
-      <li><a href="#tsukurite">作り手</a></li>
-      <li><a href="#shinjou">信条</a></li>
-      <li><a href="#otonau">店</a></li>
+  <a class="brand ito" href="#main">土と糸<small>TSUCHI to ITO</small></a>
+  <nav class="site-nav" aria-label="ページ内">
+    <button class="menu-btn nijimi" type="button" popovertarget="site-menu" aria-controls="site-menu">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7h14"/><path d="M3 13h14"/></svg><span>メニュー</span>
+    </button>
+    <ul id="site-menu" popover="auto">
+      <li><a class="nijimi" href="#tana">道具</a></li>
+      <li><a class="nijimi" href="#tsukurite">作り手</a></li>
+      <li><a class="nijimi" href="#shinjou">信条</a></li>
+      <li><a class="nijimi" href="#otonau">店</a></li>
     </ul>
   </nav>
 </header>
 
-<main>
+<main id="main">
 
   <section class="hero">
-    <div class="hero-tate reveal">
-      <span>　手</span>
-      <span>　が</span>
-      <span>　憶</span>
-      <span>　え</span>
-      <span>　る</span>
-      <span class="mark">　道</span>
-      <span class="mark">　具</span>
-      <span>　を</span>
-    </div>
+    <p class="hero-tate reveal"><span>手が憶える<span class="mark">道具</span>を</span></p>
     <div class="hero-body">
-      <h1 class="reveal delay-1">
-        <span class="accent">用</span>の<span class="accent">美</span>を、<br>
-        いまの日々に。
-        <span class="small-en">UTSUWA · NUNO · KIJI ── MINGEI SUNDRIES</span>
-      </h1>
-      <p class="reveal delay-2">
-        小鹿田の壺、紬の端布、桐の小箱。<br>
-        無名の作り手が、無心に拵えた道具ばかりを集めています。日用の中にこそ、最も健やかな美しさが宿る。柳宗悦の言葉を、私たちは古道具の手触りで確かめてきました。直しながら、長く使う。それが暮らしの底にある豊かさだと信じています。
-      </p>
-      <div class="hero-meta reveal delay-3">
-        <span>創業<b>令和三年 春</b></span>
-        <span>取扱<b>古道具 ・ 民藝 ・ 古布</b></span>
-        <span>所在<b>岡山 ・ 倉敷</b></span>
-      </div>
+      <h1 class="reveal delay-1"><span class="accent">用</span>の<span class="accent">美</span>を、<br>いまの日々に。<span class="small-en"><span class="ph">UTSUWA · NUNO · KIJI</span> ── <span class="ph">MINGEI SUNDRIES</span></span></h1>
+      <p class="reveal delay-2">小鹿田の壺、紬の端布、桐の小箱。<br>無名の<wbr>作り手が、無心に<wbr>拵えた<wbr>道具ばかりを<wbr>集めています。日用の中にこそ、最も<wbr>健やかな<wbr>美しさが宿る。柳宗悦の<wbr>言葉を、私たちは<wbr>古道具の<wbr>手触りで<wbr>確かめてきました。直しながら、長く使う。それが<wbr>暮らしの<wbr>底にある<wbr>豊かさだと<wbr>信じています。</p>
+      <dl class="hero-meta reveal delay-3">
+        <div><dt>創業</dt><dd>令和三年春</dd></div>
+        <div><dt>取扱</dt><dd>古道具・民藝・古布</dd></div>
+        <div><dt>所在</dt><dd>岡山・倉敷</dd></div>
+      </dl>
     </div>
   </section>
 
   <section class="quote">
-    <blockquote>
-      用と美が結ばれるところに、本当の工藝の世界は約束される
-    </blockquote>
+    <blockquote><span class="ph">用と美が結ばれるところに、</span><br><span class="ph">本当の工藝の世界は</span><span class="ph">約束される</span></blockquote>
     <cite>柳宗悦『工藝の道』より</cite>
   </section>
 
   <section id="tana">
     <div class="shou">
       <div class="no">壹</div>
-      <h2>
-        道具棚
-        <small>UTSUWA TANA ─ AUGUST</small>
-      </h2>
+      <h2>道具棚<small>UTSUWA TANA ─ AUGUST</small></h2>
     </div>
     <div class="tana tana-grid">
-      <!-- 1 -->
       <article class="dougu reveal">
         <span class="tag sumi">入荷</span>
         <div class="dougu-frame">
           <svg class="utsuwa" viewBox="0 0 200 240" aria-hidden="true">
             <defs>
               <radialGradient id="g1" cx=".4" cy=".3"><stop offset="0" stop-color="#7a4a2d"/><stop offset="1" stop-color="#3a2515"/></radialGradient>
+              <clipPath id="kuchi"><ellipse cx="100" cy="108" rx="83" ry="31.5"/></clipPath>
             </defs>
-            <ellipse cx="100" cy="200" rx="78" ry="14" fill="rgba(26,23,20,.18)"/>
-            <path d="M40 100 Q40 60 100 55 Q160 60 160 100 L150 210 Q100 230 50 210 Z" fill="url(#g1)"/>
-            <path d="M40 100 Q40 60 100 55 Q160 60 160 100" fill="none" stroke="#1a1714" stroke-width="1" opacity=".4"/>
-            <ellipse cx="100" cy="58" rx="60" ry="10" fill="#1a1714" opacity=".55"/>
-            <path d="M60 130 Q100 145 140 130" stroke="#f3ecdc" stroke-width=".8" fill="none" opacity=".25"/>
+            <ellipse cx="100" cy="168" rx="70" ry="11" fill="rgba(26,23,20,.18)"/>
+            <path d="M14 108 C16 136 40 154 64 158 L66 167 Q100 177 134 167 L136 158 C160 154 184 136 186 108 Z" fill="url(#g1)"/>
+            <ellipse cx="100" cy="108" rx="86" ry="34" fill="#3a2515"/>
+            <ellipse cx="100" cy="108" rx="83" ry="31.5" fill="#f3ecdc"/>
+            <g clip-path="url(#kuchi)" fill="none" stroke="#7a4a2d" opacity=".9">
+              <ellipse cx="100" cy="116.4" rx="75" ry="29.6" stroke-width="6" stroke-dasharray="2.341 4.545"/>
+              <ellipse cx="100" cy="124.2" rx="63" ry="24.9" stroke-width="5.5" stroke-dasharray="2.235 4.339"/>
+              <ellipse cx="100" cy="130.7" rx="51" ry="20.1" stroke-width="5" stroke-dasharray="2.095 4.067"/>
+              <ellipse cx="100" cy="135.8" rx="39" ry="15.4" stroke-width="4.4" stroke-dasharray="1.902 3.693"/>
+              <ellipse cx="100" cy="139.6" rx="27" ry="10.7" stroke-width="3.8" stroke-dasharray="1.756 3.409"/>
+              <ellipse cx="100" cy="141.9" rx="15" ry="5.9" stroke-width="3" stroke-dasharray="1.463 2.841"/>
+            </g>
           </svg>
         </div>
         <div class="dougu-cap">
-          <h3>小鹿田焼 飛び鉋八寸鉢<small>ONTAYAKI · TOBI-KANNA</small></h3>
+          <h3><span class="ph ma">小鹿田焼</span><span class="ph">飛び鉋八寸鉢</span><small>ONTAYAKI · TOBI-KANNA</small></h3>
           <span class="price"><small>¥</small>14,300</span>
-          <p>大分・小鹿田。坂本工窯のもの。煮物にも汁物にも、毎日使える径。</p>
+          <p>大分・小鹿田の窯のもの。煮物にも汁物にも、毎日使える径。</p>
         </div>
       </article>
-      <!-- 2 -->
       <article class="dougu reveal delay-1">
         <span class="tag ai">藍</span>
         <div class="dougu-frame">
@@ -699,12 +866,11 @@
           </svg>
         </div>
         <div class="dougu-cap">
-          <h3>阿波藍 型染め木綿風呂敷<small>AWA-AI · KATAZOME</small></h3>
+          <h3><span class="ph ma">阿波藍</span><span class="ph">型染め木綿風呂敷</span><small>AWA-AI · KATAZOME</small></h3>
           <span class="price"><small>¥</small>8,800</span>
-          <p>徳島・佐藤さん絞り。三尺寸。経年で深まる藍の色。</p>
+          <p>徳島・佐藤さんの型染め。二四巾（約九〇糎四方）。経年で深まる藍の色。</p>
         </div>
       </article>
-      <!-- 3 -->
       <article class="dougu reveal delay-2">
         <div class="dougu-frame">
           <svg class="utsuwa" viewBox="0 0 220 260" aria-hidden="true">
@@ -720,71 +886,77 @@
           </svg>
         </div>
         <div class="dougu-cap">
-          <h3>桐の薬箪笥 四つ抽<small>KIRI · KUSURI-DANSU</small></h3>
+          <h3><span class="ph ma">桐の薬箪笥</span><span class="ph">四つ抽</span><small>KIRI · KUSURI-DANSU</small></h3>
           <span class="price"><small>¥</small>38,000</span>
           <p>明治末期。岩手のものと思しい。手書きの薬名が遺る。</p>
         </div>
       </article>
-      <!-- 4 -->
       <article class="dougu reveal delay-3">
         <span class="tag">逸品</span>
         <div class="dougu-frame">
           <svg class="utsuwa" viewBox="0 0 220 240" aria-hidden="true">
-            <ellipse cx="110" cy="210" rx="70" ry="10" fill="rgba(26,23,20,.2)"/>
-            <path d="M50 150 Q50 80 110 75 Q170 80 170 150 Q170 210 110 215 Q50 210 50 150 Z" fill="#f3ecdc" stroke="#7a4a2d" stroke-width="1.5"/>
-            <path d="M70 145 Q110 165 150 145" stroke="#7a4a2d" stroke-width="1" fill="none" opacity=".5"/>
-            <ellipse cx="110" cy="78" rx="58" ry="8" fill="#7a4a2d" opacity=".4"/>
-            <circle cx="95" cy="120" r="3" fill="#1d3a5f"/>
-            <path d="M90 130 Q100 135 115 132" stroke="#1d3a5f" stroke-width="1.2" fill="none"/>
+            <ellipse cx="110" cy="210" rx="62" ry="10" fill="rgba(26,23,20,.2)"/>
+            <path d="M86 78 L85 92 C62 98 48 118 48 143 C48 172 64 192 82 202 L83 210 Q110 217 137 210 L138 202 C156 192 172 172 172 143 C172 118 158 98 135 92 L134 78 Z" fill="#f3ecdc" stroke="#7a4a2d" stroke-width="1.5"/>
+            <ellipse cx="110" cy="78" rx="24" ry="5.5" fill="#bca38d" stroke="#7a4a2d" stroke-width="1.5"/>
+            <g fill="none" stroke="#1d3a5f" stroke-width="1.4" stroke-linecap="round">
+              <path d="M85 93 Q110 100 135 93 M80 199 Q110 208 140 199"/>
+              <path d="M112 190 Q113 158 101 126 M112 190 Q118 160 134 141"/>
+            </g>
+            <g fill="#1d3a5f">
+              <path d="M112 190 Q92 172 82 146 Q104 164 112 190 Z M112 190 Q128 176 148 164 Q134 186 112 190 Z M109 160 Q98 154 92 142 Q107 148 109 160 Z M119 163 Q120 152 113 143 Q124 149 119 163 Z"/>
+              <ellipse cx="101" cy="115" rx="2.8" ry="5.2" transform="rotate(0 101 121)"/><ellipse cx="101" cy="115" rx="2.8" ry="5.2" transform="rotate(72 101 121)"/><ellipse cx="101" cy="115" rx="2.8" ry="5.2" transform="rotate(144 101 121)"/><ellipse cx="101" cy="115" rx="2.8" ry="5.2" transform="rotate(216 101 121)"/><ellipse cx="101" cy="115" rx="2.8" ry="5.2" transform="rotate(288 101 121)"/>
+              <circle cx="136" cy="138" r="3.4"/><circle cx="142" cy="133" r="2.2"/>
+            </g>
+            <circle cx="101" cy="121" r="2" fill="#f3ecdc"/>
           </svg>
         </div>
         <div class="dougu-cap">
-          <h3>李朝白磁 染付草花文小壺<small>LI-CHO · SOMETSUKE</small></h3>
+          <h3><span class="ph ma">李朝白磁</span><span class="ph">染付草花文小壺</span><small>LI-CHO · SOMETSUKE</small></h3>
           <span class="price"><small>¥</small>52,000</span>
           <p>十九世紀半ば。底にニュウあるも美しい焼き。書院に。</p>
         </div>
       </article>
-      <!-- 5 -->
       <article class="dougu reveal">
         <div class="dougu-frame">
           <svg class="utsuwa" viewBox="0 0 220 240" aria-hidden="true">
-            <rect x="40" y="100" width="140" height="100" fill="#a86b48"/>
-            <rect x="35" y="95" width="150" height="14" fill="#7a4a2d"/>
-            <rect x="40" y="115" width="140" height="6" fill="#3a2515"/>
-            <g opacity=".5" stroke="#3a2515" stroke-width="1">
-              <line x1="50" y1="130" x2="170" y2="130"/>
-              <line x1="50" y1="155" x2="170" y2="155"/>
-              <line x1="50" y1="180" x2="170" y2="180"/>
+            <defs><clipPath id="ita"><path d="M46 96 H174 L200 132 H20 Z"/></clipPath></defs>
+            <ellipse cx="110" cy="184" rx="86" ry="9" fill="rgba(26,23,20,.18)"/>
+            <path d="M50 143 H66 L50 184 Z M170 143 H154 L170 184 Z" fill="#3a2515"/>
+            <rect x="60" y="153" width="100" height="6" fill="#3a2515"/>
+            <rect x="36" y="143" width="14" height="41" fill="#5a3a22"/>
+            <rect x="170" y="143" width="14" height="41" fill="#5a3a22"/>
+            <path d="M46 96 H174 L200 132 H20 Z" fill="#a86b48"/>
+            <g clip-path="url(#ita)" fill="none" stroke="#7a4a2d" stroke-width="1.2">
+              <path d="M26 116 C58 109 84 110 98 114 C84 119 56 121 24 121"/>
+              <path d="M30 111 C70 102 116 104 130 113 C116 123 72 126 22 125"/>
+              <path d="M36 105 C88 95 146 99 160 112 C146 127 88 131 20 129"/>
+              <path d="M52 99 C116 92 172 98 184 111 C176 126 150 131 120 134"/>
             </g>
-            <circle cx="110" cy="160" r="5" fill="#1a1714"/>
-            <rect x="105" y="155" width="10" height="3" fill="#1a1714"/>
+            <rect x="20" y="132" width="180" height="11" fill="#7a4a2d"/>
+            <path d="M20 136 Q80 133.5 130 136.5 T200 135 M20 140 Q90 141 200 139.5" fill="none" stroke="#3a2515" stroke-width="1" opacity=".5"/>
           </svg>
         </div>
         <div class="dougu-cap">
-          <h3>欅 一枚板 文机<small>KEYAKI · FUMIZUKUE</small></h3>
+          <h3><span class="ph ma">欅</span><span class="ph ma">一枚板</span><span class="ph">文机</span><small>KEYAKI · FUMIZUKUE</small></h3>
           <span class="price"><small>¥</small>78,000</span>
           <p>戦前のもの。鉋目を残し、再仕上げ済。座して書く道具。</p>
         </div>
       </article>
-      <!-- 6 -->
       <article class="dougu reveal delay-1">
         <span class="tag sumi">古布</span>
         <div class="dougu-frame">
           <svg class="utsuwa" viewBox="0 0 220 240" aria-hidden="true">
-            <rect x="30" y="40" width="160" height="160" fill="#5a6b3e"/>
-            <g opacity=".55" stroke="#1a1714" stroke-width=".8" fill="none">
-              <pattern id="asanoha" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
-                <path d="M20 0 L20 20 L0 20 M20 20 L40 20 M20 20 L0 40 M20 20 L40 40"/>
-              </pattern>
-              <rect x="30" y="40" width="160" height="160" fill="url(#asanoha)"/>
-            </g>
-            <rect x="30" y="40" width="160" height="160" fill="none" stroke="#3a2515" stroke-width="1.5"/>
+            <defs><pattern id="asanoha" x="30" y="40" width="40" height="22.857" patternUnits="userSpaceOnUse"><path d="M0 0V22.9M20 0V22.9M0 0L40 22.9M40 0L0 22.9M0 0L6.7 11.4L0 22.9M40 0L33.3 11.4L40 22.9M6.7 11.4H33.3M0 0H40M0 22.9H40M13.3 0L20 11.4L26.7 0M13.3 22.9L20 11.4L26.7 22.9" fill="none" stroke="#f3ecdc" stroke-width="1"/></pattern></defs>
+            <path d="M30 40H190V158L148 200H30Z" fill="#5a6b3e"/>
+            <path d="M30 40H190V158L148 200H30Z" fill="url(#asanoha)" opacity=".55"/>
+            <path d="M30 40H190V158L148 200H30Z" fill="none" stroke="#3a2515" stroke-width="1.5"/>
+            <path d="M190 158L148 200L150 160Z" fill="#a86b48" stroke="#3a2515" stroke-width="1.2" stroke-linejoin="round"/>
           </svg>
         </div>
         <div class="dougu-cap">
-          <h3>麻の葉文様 古布袷<small>ASANOHA · KOFU</small></h3>
+          <h3><span class="ph ma">麻の葉文様</span><span class="ph">古布袷</span><small>ASANOHA · KOFU</small></h3>
           <span class="price"><small>¥</small>6,600</span>
-          <p>大正期 木綿。継ぎ当てあり。座布団地に。</p>
+          <p>大正期の木綿。継ぎ当てあり。座布団地に。</p>
         </div>
       </article>
     </div>
@@ -793,32 +965,29 @@
   <section id="tsukurite">
     <div class="shou">
       <div class="no">貳</div>
-      <h2>
-        作り手のこと
-        <small>HANDS THAT MAKE</small>
-      </h2>
+      <h2>作り手のこと<small>HANDS THAT MAKE</small></h2>
     </div>
     <div class="tsukurite">
       <article class="hito reveal">
-        <div class="hito-no">作 第 ○○一 番</div>
-        <h3>坂本 茂木</h3>
-        <p class="yomi">さかもと しげき</p>
-        <span class="kobou">小鹿田焼 坂本工窯</span>
-        <p>九代続く窯元の九代目。粘土の蹴轆轤を踏みつづけて五十年。「同じ皿を百枚作る、それが仕事だ」と仰る。当店では飯碗、八寸鉢、湯呑を扱う。</p>
+        <div class="hito-no"><span class="ma">作</span>第〇〇一番</div>
+        <h3><span class="ma">松隈</span>重雄</h3>
+        <p class="yomi"><span class="ma">まつくま</span>しげお</p>
+        <span class="kobou">小鹿田焼の窯元</span>
+        <p>九代続く<wbr>窯元の<wbr>九代目。粘土の<wbr>蹴轆轤を<wbr>踏みつづけて<wbr>五十年。「同じ皿を<wbr>百枚作る、それが<wbr>仕事だ」と<wbr>仰る。当店では<wbr>飯碗、八寸鉢、湯呑を<wbr>扱う。</p>
       </article>
       <article class="hito reveal delay-1">
-        <div class="hito-no">作 第 ○○二 番</div>
-        <h3>佐藤 千恵</h3>
-        <p class="yomi">さとう ちえ</p>
-        <span class="kobou">徳島 ・ 阿波藍染め</span>
-        <p>祖父の代から続く藍甕を守る。蓼藍の葉から建てる地藍にこだわり、年に一度の藍建ての季節に必ず訪ねている。風呂敷、半襟、手ぬぐい。</p>
+        <div class="hito-no"><span class="ma">作</span>第〇〇二番</div>
+        <h3><span class="ma">佐藤</span>千恵</h3>
+        <p class="yomi"><span class="ma">さとう</span>ちえ</p>
+        <span class="kobou">徳島・阿波藍染め</span>
+        <p>祖父の代から<wbr>続く<wbr>藍甕を守る。蓼藍の葉から<wbr>建てる<wbr>地藍に<wbr>こだわり、年に一度の<wbr>藍建ての<wbr>季節に<wbr>必ず<wbr>訪ねている。風呂敷、半襟、手ぬぐい。</p>
       </article>
       <article class="hito reveal delay-2">
-        <div class="hito-no">作 第 ○○三 番</div>
-        <h3>奥山 信之</h3>
-        <p class="yomi">おくやま のぶゆき</p>
-        <span class="kobou">岩手 ・ 桐木工</span>
-        <p>桐箪笥職人の三代目。修繕も請ける。古い桐の道具を当店に持ち込むのは、たいてい彼の見立て。底裏の鉋目を見れば、丁寧な仕事ぶりが分かる。</p>
+        <div class="hito-no"><span class="ma">作</span>第〇〇三番</div>
+        <h3><span class="ma">奥山</span>信之</h3>
+        <p class="yomi"><span class="ma">おくやま</span>のぶゆき</p>
+        <span class="kobou">岩手・桐木工</span>
+        <p>桐箪笥職人の<wbr>三代目。修繕も請ける。古い桐の<wbr>道具を<wbr>当店に<wbr>持ち込むのは、たいてい<wbr>彼の見立て。底裏の<wbr>鉋目を見れば、丁寧な<wbr>仕事ぶりが分かる。</p>
       </article>
     </div>
   </section>
@@ -826,42 +995,39 @@
   <section id="yomu">
     <div class="shou">
       <div class="no">參</div>
-      <h2>
-        読みもの
-        <small>YOMIMONO ─ ESSAYS</small>
-      </h2>
+      <h2>読みもの<small>YOMIMONO ─ ESSAYS</small></h2>
     </div>
     <div class="yomimono">
       <article class="article reveal">
         <div class="article-no">第〇五話</div>
         <div>
-          <p class="date">令和六年 ・ 葉月廿日</p>
-          <h3>飛び鉋を、台所で。<br>毎日使う器の選び方</h3>
-          <p>飛び鉋の小鹿田焼が、なぜ料理に映えるのか。粗い土肌が油や醤を含み、いつしか器が育っていく。日々の手入れと、十年使った後の景色について書きました。</p>
+          <p class="date">令和六年・葉月廿日</p>
+          <h3><span class="ph">飛び鉋を、台所で。</span><br><span class="ph">毎日使う器の選び方</span></h3>
+          <p>飛び鉋の<wbr>小鹿田焼が、なぜ<wbr>料理に<wbr>映えるのか。粗い<wbr>土肌が<wbr>油や醤を<wbr>含み、いつしか<wbr>器が<wbr>育っていく。日々の<wbr>手入れと、十年使った<wbr>後の<wbr>景色について<wbr>書きました。</p>
         </div>
       </article>
       <article class="article reveal delay-1">
         <div class="article-no">第〇四話</div>
         <div>
-          <p class="date">令和六年 ・ 文月七日</p>
-          <h3>藍は呼吸する。<br>阿波の藍建てを訪ねて</h3>
-          <p>「藍は生きものだ」と仰る佐藤さんの工房を、夏のはじめに訪ねました。蓼藍の葉を発酵させる甕の縁で、白い泡が静かに咲く。あの色の源を、こちらに記します。</p>
+          <p class="date">令和六年・文月七日</p>
+          <h3><span class="ph">藍は呼吸する。</span><br><span class="ph">阿波の藍建てを訪ねて</span></h3>
+          <p>「藍は<wbr>生きものだ」と<wbr>仰る<wbr>佐藤さんの<wbr>工房を、夏のはじめに<wbr>訪ねました。蓼藍の葉を<wbr>発酵させる<wbr>甕の縁で、白い泡が<wbr>静かに咲く。あの色の<wbr>源を、こちらに<wbr>記します。</p>
         </div>
       </article>
       <article class="article reveal delay-2">
         <div class="article-no">第〇三話</div>
         <div>
-          <p class="date">令和六年 ・ 水無月十日</p>
-          <h3>古道具を、直して使う。<br>桐箪笥の経年について</h3>
-          <p>桐は呼吸する木。乾く、湿る、を何十年と繰り返した抽斗が、ほんの少し膨らんでいる。慌てて削らず、季節を待つ。古道具との付き合い方を奥山さんに学んでいます。</p>
+          <p class="date">令和六年・水無月十日</p>
+          <h3><span class="ph">古道具を、直して使う。</span><br><span class="ph">桐箪笥の経年について</span></h3>
+          <p>桐は<wbr>呼吸する木。乾く、湿る、を<wbr>何十年と<wbr>繰り返した<wbr>抽斗が、ほんの少し<wbr>膨らんでいる。慌てて削らず、季節を待つ。古道具との<wbr>付き合い方を<wbr>奥山さんに<wbr>学んでいます。</p>
         </div>
       </article>
       <article class="article reveal delay-3">
         <div class="article-no">第〇二話</div>
         <div>
-          <p class="date">令和六年 ・ 皐月廿三日</p>
-          <h3>無名性ということ。<br>柳宗悦の遺した問い</h3>
-          <p>「下手物」を美しいと見抜いた柳宗悦。作家ものではなく、市井の道具にこそ宿る美しさを、私たちの古道具棚に置き換えて考えてみます。</p>
+          <p class="date">令和六年・皐月廿三日</p>
+          <h3><span class="ph">無名性ということ。</span><br><span class="ph">柳宗悦の遺した問い</span></h3>
+          <p>「下手物」を<wbr>美しいと<wbr>見抜いた<wbr>柳宗悦。作家ものではなく、市井の<wbr>道具にこそ<wbr>宿る<wbr>美しさを、私たちの<wbr>古道具棚に<wbr>置き換えて<wbr>考えてみます。</p>
         </div>
       </article>
     </div>
@@ -870,56 +1036,48 @@
   <section id="shinjou" class="shinjou">
     <div class="shou">
       <div class="no">肆</div>
-      <h2>
-        店の信条
-        <small>FOUR PRINCIPLES</small>
-      </h2>
+      <h2>店の信条<small>FOUR PRINCIPLES</small></h2>
     </div>
     <div class="shinjou-list">
       <div class="jou">
         <div class="num">壹</div>
-        <h4>用に適う美</h4>
-        <p>飾る道具より、使う道具を選ぶ。手に持ったときに「いい」と感じる重みと、毎日使ったあとに育つ景色を信じています。</p>
+        <h3>用に適う美</h3>
+        <p>飾る道具より、使う道具を<wbr>選ぶ。手に<wbr>持ったときに<wbr>「いい」と<wbr>感じる<wbr>重みと、毎日<wbr>使ったあとに<wbr>育つ景色を<wbr>信じています。</p>
       </div>
       <div class="jou">
         <div class="num">貳</div>
-        <h4>無名の手</h4>
-        <p>銘の有無で価値は決まらない。市井の作り手が無心に拵えたものこそ、私たちが取り扱うべき道具だと考えます。</p>
+        <h3>無名の手</h3>
+        <p>銘の有無で<wbr>価値は<wbr>決まらない。市井の<wbr>作り手が<wbr>無心に<wbr>拵えたものこそ、私たちが<wbr>取り扱うべき<wbr>道具だと<wbr>考えます。</p>
       </div>
       <div class="jou">
         <div class="num">參</div>
-        <h4>直して使う</h4>
-        <p>欠けた、軋んだ、汚れた——それは終わりではなく、続きの始まり。金継ぎ、桐の修繕、藍の染め直し。続けるための仕事を受けます。</p>
+        <h3>直して使う</h3>
+        <p>欠けた、軋んだ、汚れた——<wbr>それは<wbr>終わりではなく、続きの始まり。金継ぎ、桐の修繕、藍の染め直し。続けるための<wbr>仕事を<wbr>受けます。</p>
       </div>
       <div class="jou">
         <div class="num">肆</div>
-        <h4>急がぬ商い</h4>
-        <p>仕入れも、お渡しも、急ぎません。買い手の方に、何度でも見にきていただきたい。買わずに帰る日があっても構わない店です。</p>
+        <h3>急がぬ商い</h3>
+        <p>仕入れも、お渡しも、急ぎません。買い手の方に、何度でも<wbr>見にきて<wbr>いただきたい。買わずに<wbr>帰る日が<wbr>あっても<wbr>構わない店です。</p>
       </div>
     </div>
   </section>
 
   <section id="otonau" class="otonau">
     <div class="mise-info">
-      <h2>
-        店に訪うひと<small>OTONAU ─ VISIT</small>
-      </h2>
-      <p style="margin-top:1.5rem;font-size:.95rem;line-height:2;letter-spacing:.06em;">
-        倉敷美観地区の路地裏。元は呉服商の蔵を改装した、二十坪ほどの古道具屋です。お電話でのお取り置き、地方発送どちらも承ります。月に一度、信州や山陰の道具市にも参じております。
-      </p>
+      <h2>店に訪うひと<small>OTONAU ─ VISIT</small></h2>
+      <p>倉敷美観地区の<wbr>路地裏。元は<wbr>呉服商の<wbr>蔵を<wbr>改装した、二十坪ほどの<wbr>古道具屋です。お電話での<wbr>お取り置き、地方発送<wbr>どちらも<wbr>承ります。月に一度、信州や<wbr>山陰の<wbr>道具市にも<wbr>参じております。</p>
       <dl>
-        <dt>店主</dt><dd>林 美咲（はやし みさき）</dd>
-        <dt>住所</dt><dd>岡山県倉敷市本町 七 ─ 三 二</dd>
-        <dt>電話</dt><dd>○八六─四二二─×××○</dd>
-        <dt>営業</dt><dd>金 ・ 土 ・ 日 / 十一時 ─ 十八時</dd>
-        <dt>定休</dt><dd>月 ・ 火 ・ 水 ・ 木</dd>
+        <dt>店主</dt><dd><span class="ma">林</span>美咲（<span class="ma">はやし</span>みさき）</dd>
+        <dt>住所</dt><dd>岡山県倉敷市本町七-三二</dd>
+        <dt>電話</dt><dd>〇八六-四二二-×××〇</dd>
+        <dt>営業</dt><dd>金・土・日／十一時─十八時</dd>
+        <dt>定休</dt><dd>月・火・水・木</dd>
       </dl>
     </div>
     <div class="mise-card">
-      <div class="stamp">林印</div>
-      <p>古道具は、買い手が選ぶ前に、道具のほうが買い手を選ぶことがあります。</p>
-      <p>急がず、迷い、そして手に取ってみてください。私たちの店は、そのための場所です。お茶を一服差し上げますので、どうぞお気軽に。</p>
-      <p style="margin-top:2rem;font-family:var(--font-mei);font-size:.78rem;letter-spacing:.4em;color:var(--sabi);">— 店主 林 美咲</p>
+      <p>古道具は、買い手が<wbr>選ぶ前に、道具のほうが<wbr>買い手を<wbr>選ぶことがあります。</p>
+      <p>急がず、迷い、そして<wbr>手に取って<wbr>みてください。私たちの<wbr>店は、そのための<wbr>場所です。お茶を<wbr>一服<wbr>差し上げますので、どうぞお気軽に。</p>
+      <p class="shomei"><span>— <span class="ma">店主</span><span class="ma">林</span>美咲</span><span class="stamp" aria-hidden="true">林印</span></p>
     </div>
   </section>
 
@@ -927,31 +1085,34 @@
 
 <footer>
   <div>
-    <a class="brand" href="../">
-      土と糸
-      <small>TSUCHI to ITO</small>
-    </a>
+    <a class="brand ito" href="#main">土と糸<small>TSUCHI to ITO</small></a>
   </div>
-  <ul class="links" style="list-style:none">
-    <li>道具棚</li>
-    <li>作り手</li>
-    <li>読みもの</li>
-    <li>店の案内</li>
-    <li>古道具買取</li>
+  <ul class="links">
+    <li><a class="ito" href="#tana">道具棚</a></li>
+    <li><a class="ito" href="#tsukurite">作り手</a></li>
+    <li><a class="ito" href="#yomu">読みもの</a></li>
+    <li><a class="ito" href="#otonau">店の案内</a></li>
+    <li><a class="ito" href="#otonau">古道具買取</a></li>
   </ul>
-  <div class="copyr">© 令和六年 土と糸 ・ TSUCHI TO ITO ─ 民藝デザイン研究のための架空店舗です</div>
+  <div class="copyr"><span class="ph ma">© 令和六年</span><span class="ph ma">土と糸・TSUCHI to ITO</span><span class="ph">民藝デザイン研究のための架空店舗です</span></div>
 </footer>
 
 <script>
-  // 軽い手書き感のためのIntersection
-  const io = new IntersectionObserver((entries)=>{
+  // スマホの暖簾：行き先を選んだら上げる。画面が広くなって帯に並んだときも閉じる
+  const menu=document.getElementById('site-menu');
+  const ageru=()=>{if(menu.matches(':popover-open'))menu.hidePopover()};
+  menu.addEventListener('click',e=>{if(e.target.closest('a'))ageru()});
+  matchMedia('(min-width:600px)').addEventListener('change',ageru);
+
+  // 見えた所から順に立ち上げる。上へ大きく広げた枠で見るので、一気に送って通り過ぎた分も出る
+  const io=new IntersectionObserver(entries=>{
     entries.forEach(e=>{
       if(e.isIntersecting){
         e.target.style.animationPlayState='running';
         io.unobserve(e.target);
       }
     });
-  },{threshold:.1});
+  },{threshold:.1,rootMargin:'100000px 0px 0px'});
   document.querySelectorAll('.reveal').forEach(el=>{
     el.style.animationPlayState='paused';
     io.observe(el);
