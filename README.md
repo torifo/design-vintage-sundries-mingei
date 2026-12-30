@@ -112,3 +112,11 @@ Navigator: [design showroom](https://design-showroom.riumu.net/)
 
 ヴィンテージ雑貨 ・ ペルソナシリーズ4作のうち1作。
 ナビゲーターページ: [デザインショールーム](https://design-showroom.riumu.net/)
+
+## ライセンス
+
+© 2026 torifo. All rights reserved.
+
+無断での利用・改変・再配布はできません。
+
+同梱の `SKILL.md` を手元のエージェントに読ませて、デザインの参考にすることはできます。
